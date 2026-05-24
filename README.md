@@ -48,3 +48,9 @@ Install a specific version:
 ## License
 
 This project is licensed under the [Apache License 2.0](LICENSE).
+
+---
+
+<p align="center">
+  <strong>Built with ❤️ by the CommandOSS Team</strong>
+</p>
